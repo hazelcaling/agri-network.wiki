@@ -1,1 +1,1 @@
-Welcome to the agri-network wiki!
+Agri Network is a web application designed to connect farmers with buyers, facilitate the posting and browsing of agricultural listings, and provide a platform for investment opportunities. This project aims to streamline agricultural trade and support Filipino farmers by leveraging modern web technologies.
